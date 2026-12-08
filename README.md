@@ -72,33 +72,38 @@ E2B (e2b-dev) provides secure, isolated cloud sandboxes for AI agents and AI-gen
 
 Everything profiled for E2B is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/e2b-dev/](https://apis.io/providers/e2b-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (14)
 
 - [E2B Code Interpreter SDK](https://apis.io/apis/e2b-dev/e2b-code-interpreter-api/) — Higher-level SDK on top of the Sandbox API that exposes a Jupyter-style code interpreter for LLM-driven Python and JavaScript execution. Returns structured…
 - [E2B Desktop Sandbox SDK](https://apis.io/apis/e2b-dev/e2b-desktop-api/) — Sandbox flavor that boots a Linux desktop environment with a noVNC stream and exposes mouse, keyboard, screenshot, and window-management primitives. Built…
-- [E2B Access Tokens API](https://apis.io/apis/e2b-dev/e2b-dev-access-tokens-api/) — The access-tokens API from E2B — 2 operation(s) for access-tokens.
-- [E2B Admin API](https://apis.io/apis/e2b-dev/e2b-dev-admin-api/) — The admin API from E2B — 4 operation(s) for admin.
-- [E2B API Keys API](https://apis.io/apis/e2b-dev/e2b-dev-api-keys-api/) — The api-keys API from E2B — 2 operation(s) for api-keys.
-- [E2B Auth API](https://apis.io/apis/e2b-dev/e2b-dev-auth-api/) — The auth API from E2B — 3 operation(s) for auth.
 - [E2B Events API](https://apis.io/apis/e2b-dev/e2b-dev-events-api/) — The events API from E2B — 2 operation(s) for events.
-- [E2B Health API](https://apis.io/apis/e2b-dev/e2b-dev-health-api/) — The Health API from E2B — 1 operation(s) for health.
 - [E2B Sandboxes API](https://apis.io/apis/e2b-dev/e2b-dev-sandboxes-api/) — The sandboxes API from E2B — 13 operation(s) for sandboxes.
-- [E2B Snapshots API](https://apis.io/apis/e2b-dev/e2b-dev-snapshots-api/) — The snapshots API from E2B — 1 operation(s) for snapshots.
 - [E2B Tags API](https://apis.io/apis/e2b-dev/e2b-dev-tags-api/) — The tags API from E2B — 2 operation(s) for tags.
 - [E2B Templates API](https://apis.io/apis/e2b-dev/e2b-dev-templates-api/) — The templates API from E2B — 11 operation(s) for templates.
 - [E2B Volumes API](https://apis.io/apis/e2b-dev/e2b-dev-volumes-api/) — The volumes API from E2B — 5 operation(s) for volumes.
 - [E2B Webhooks API](https://apis.io/apis/e2b-dev/e2b-dev-webhooks-api/) — The webhooks API from E2B — 2 operation(s) for webhooks.
 - [E2B Sandbox Events And Webhooks API](https://apis.io/apis/e2b-dev/e2b-dev-e2b-sandbox-events-and-webhooks-api-api/) — The E2B Sandbox Events And Webhooks API API from E2B — 0 operation(s) for e2b sandbox events and webhooks api.
+- [E2B Envd API](https://apis.io/apis/e2b-dev/e2b-dev-envd-api/) — The Envd API from E2B — 3 operation(s) for envd.
+- [E2B Filesystem API](https://apis.io/apis/e2b-dev/e2b-dev-filesystem-api/) — The Filesystem API from E2B — 10 operation(s) for filesystem.
+- [E2B Process API](https://apis.io/apis/e2b-dev/e2b-dev-process-api/) — The Process API from E2B — 8 operation(s) for process.
+- [E2B Secrets API](https://apis.io/apis/e2b-dev/e2b-dev-secrets-api/) — The Secrets API from E2B — 2 operation(s) for secrets.
+- [E2B Teams API](https://apis.io/apis/e2b-dev/e2b-dev-teams-api/) — The Teams API from E2B — 2 operation(s) for teams.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [E2B Dev Webhooks](https://apis.io/asyncapis/e2b-dev/e2b-dev-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [E2B Dev Agentic Access](https://apis.io/agentic-access/e2b-dev/e2b-dev-agentic-access/)
+- [E2B Agentic Access](https://apis.io/agentic-access/e2b-dev/e2b-dev-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -151,37 +156,56 @@ Postman and Open Collection request collections.
 - [E2B access-tokens templates API](https://apis.io/collections/e2b-dev/postman-e2b-dev-templates-api/)
 - …and 2 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [E2B Envd Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-envd-api-phrasing-overlay/)
+- [E2B Events Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-events-api-phrasing-overlay/)
+- [E2B Filesystem Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-filesystem-api-phrasing-overlay/)
+- [E2B Process Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-process-api-phrasing-overlay/)
+- [E2B Sandboxes Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-sandboxes-api-phrasing-overlay/)
+- [E2B Secrets Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-secrets-api-phrasing-overlay/)
+- [E2B Tags Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-tags-api-phrasing-overlay/)
+- [E2B Teams Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-teams-api-phrasing-overlay/)
+- [E2B Templates Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-templates-api-phrasing-overlay/)
+- [E2B Volumes Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-volumes-api-phrasing-overlay/)
+- [E2B Webhooks Api Phrasing Overlay](https://apis.io/overlays/e2b-dev/e2b-dev-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [E2B — jsonschema rules](https://apis.io/rules/e2b-dev/e2b-dev-jsonschema-spectral-rules/)
+- [E2B API Rules](https://apis.io/rules/e2b-dev/e2b-dev-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [E2B Dev Authentication](https://apis.io/security/e2b-dev/e2b-dev-authentication/)
-- [E2B Dev Domain Security](https://apis.io/security/e2b-dev/e2b-dev-domain-security/)
-- [E2B Dev Vulnerability Disclosure](https://apis.io/security/e2b-dev/e2b-dev-vulnerability-disclosure/)
+- [E2B Authentication](https://apis.io/security/e2b-dev/e2b-dev-authentication/)
+- [E2B Domain Security](https://apis.io/security/e2b-dev/e2b-dev-domain-security/)
+- [E2B Trust Center](https://apis.io/security/e2b-dev/e2b-dev-trust-center/)
+- [E2B Vulnerability Disclosure](https://apis.io/security/e2b-dev/e2b-dev-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [E2B Dev Plans Pricing](https://apis.io/plans/e2b-dev/e2b-dev-plans-pricing/)
+- [E2B Plans Pricing](https://apis.io/plans/e2b-dev/e2b-dev-plans-pricing/)
+- [E2B Price Estimates](https://apis.io/plans/e2b-dev/e2b-dev-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [E2B Dev Rate Limits](https://apis.io/rate-limits/e2b-dev/e2b-dev-rate-limits/)
+- [E2B Rate Limits](https://apis.io/rate-limits/e2b-dev/e2b-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [E2B Dev Finops](https://apis.io/finops/e2b-dev/e2b-dev-finops/)
+- [E2B Finops](https://apis.io/finops/e2b-dev/e2b-dev-finops/)
 
 ## Where to find this API
 
@@ -192,34 +216,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://e2b.dev/docs/quickstart)
 - [API reference](https://e2b.dev/docs/sdk-reference)
 - [Pricing](https://e2b.dev/pricing)
+- [Sign up](https://console.e2b.dev/sign-up?signup_source=nav)
 - [Support](https://e2b.dev/contact)
 - [Changelog](https://e2b.dev/changelog)
 - [Blog](https://e2b.dev/resources)
+- [Security](https://e2b.dev/security)
+- [Compliance](https://e2b.dev/security)
 - [Trust centre](https://e2b.dev/security)
 - [Terms of service](https://e2b.dev/terms)
 - [Privacy policy](https://e2b.dev/privacy)
 - [GitHub](https://github.com/e2b-dev)
+- [Status](https://status.e2b.dev/)
 
 ## API Evangelist rating
 
-**Kin Score 65.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.8** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 72.8 |
+| Discoverability | 64.3 |
+| Contract quality | 79.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 82.1 |
-| Access clarity | 84.2 |
+| Access clarity | 91.5 |
 
-**Agent readiness 41.1** — agent-native
+**Agent readiness 39.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
@@ -238,6 +266,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
